@@ -1,0 +1,4 @@
+import numpy as np
+
+arr2d = np.arange(10, 26).reshape(4, 4)
+print(arr2d)
